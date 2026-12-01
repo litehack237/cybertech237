@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const WHATSAPP_NUMBER = "+237641413269";
+    const WHATSAPP_NUMBER = "237641413269";
 
     // 1. MENU MOBILE HAMBURGER
     const mobileMenuBtn = document.getElementById('mobile-menu');
