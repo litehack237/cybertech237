@@ -256,20 +256,33 @@
     </footer>
 
     <script>
-        function envoyerVersWhatsApp(event) {
+function changerOnglet(nomOnglet, boutonClique) {
+    var boutons = document.querySelectorAll('.tab-btn');
+    for (var i = 0; i < boutons.length; i++) { boutons[i].classList.remove('active'); }
+    var contenus = document.querySelectorAll('.tab-content');
+    for (var j = 0; j < contenus.length; j++) { contenus[j].classList.remove('active'); }
+    if (boutonClique) { boutonClique.classList.add('active'); }
+    var cible = document.getElementById('tab-' + nomOnglet);
+    if (cible) { cible.classList.add('active'); }
+    var champService = document.getElementById('serviceType');
+    if (champService && boutonClique) { champService.value = boutonClique.textContent.trim(); }
+}
+
+function envoyerVersWhatsApp(event) {
     if (event) event.preventDefault();
-    
     var name = document.getElementById('clientName') ? document.getElementById('clientName').value : '';
     var city = document.getElementById('clientCity') ? document.getElementById('clientCity').value : '';
     var service = document.getElementById('serviceType') ? document.getElementById('serviceType').value : '';
     var details = document.getElementById('projectDetails') ? document.getElementById('projectDetails').value : '';
     
     var texte = "DEVIS CYBERTECH237 - Client: " + name + " | Ville: " + city + " | Pole: " + service + " | Details: " + details;
-    var numero = "2376414143269"; // <-- METTEZ VOTRE NUMERO WHATSAPP ICI (ex: 237690000000)
+    var numero = "2376414143269"; 
     
     var url = "https://wa.me" + numero + "?text=" + encodeURIComponent(texte);
     window.location.href = url;
 }
-    </script>
+</script>
+<script src="script.js"></script>
 </body>
 </html>
+
