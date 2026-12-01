@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberTech237 | Réseaux, Sécurité & Solutions Web au Cameroun</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- En-tête / Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">CyberTech<span>237</span></a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Menu">☰</button>
+            <nav id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active-link">Accueil</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Expertises ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services/reseaux-it.html">🌐 Infrastructures & Réseaux</a></li>
+                            <li><a href="services/securite-cameras.html">🛡️ Vidéosurveillance & Cyber</a></li>
+                            <li><a href="services/developpement-web.html">💻 Développement Web</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#packs">Packs PME</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#devis" class="btn-nav">Devis Gratuit</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge">Agence IT 360° • Douala & Cameroun</span>
+            <h1>Sécurisez vos réseaux, protégez vos locaux et propulsez votre activité en ligne.</h1>
+            <p>De l'installation d'infrastructures réseau et vidéosurveillance IP jusqu'au développement de vos plateformes web sur mesure.</p>
+            <div class="hero-buttons">
+                <a href="#devis" class="btn-primary">Configurer mon devis</a>
+                <a href="#services" class="btn-secondary">Découvrir nos pôles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section des 4 Piliers d'expertise -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos Pôles d'Expertise</h2>
+            <p class="section-subtitle">Une approche complète pour couvrir tous vos besoins technologiques.</p>
+            
+            <div class="grid-4">
+                <div class="card">
+                    <div class="icon">🌐</div>
+                    <h3>Infrastructures & Réseaux</h3>
+                    <p>Câblage structuré RJ45, déploiement Wi-Fi pro (UniFi, MikroTik), configuration de routeurs, VPN et maintenance informatique.</p>
+                    <a href="services/reseaux-it.html" class="card-link">En savoir plus →</a>
+                </div>
+                <div class="card">
+                    <div class="icon">🛡️</div>
+                    <h3>Vidéosurveillance & Cyber</h3>
+                    <p>Installation de caméras IP (Hikvision), contrôle d'accès, pare-feu, filtrage réseau et sécurisation de vos données critiques.</p>
+                    <a href="services/securite-cameras.html" class="card-link">En savoir plus →</a>
+                </div>
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h3>Développement Web</h3>
+                    <p>Création de sites vitrines, portails de réservation, formulaires automatisés et numérisation de vos processus métiers.</p>
+                    <a href="services/developpement-web.html" class="card-link">En savoir plus →</a>
+                </div>
+                <div class="card">
+                    <div class="icon">📦</div>
+                    <h3>Packs Clés en Main</h3>
+                    <p>Solutions complètes pour lancement d'entreprise : équipement réseau préconfiguré, sécurité et présence digitale.</p>
+                    <a href="#packs" class="card-link">Voir les tarifs →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Packs Solutions -->
+    <section id="packs" class="packs">
+        <div class="container">
+            <h2 class="section-title">Packs Solutions PME</h2>
+            <p class="section-subtitle">Des formules transparentes et évolutives adaptées aux entreprises locales.</p>
+
+            <div class="grid-3">
+                <div class="pack-card">
+                    <div>
+                        <h3>Pack Présence & Bureau</h3>
+                        <div class="price-tag">
+                            <span class="price-prefix">À partir de</span>
+                            <span class="price-amount">150 000 <small>FCFA</small></span>
+                        </div>
+                        <p class="pack-desc">Idéal pour démarrer une activité avec une base numérique solide.</p>
+                        <ul>
+                            <li>✔ Site Web Vitrine (5 pages)</li>
+                            <li>✔ Configuration Routeur & Wi-Fi Pro</li>
+                            <li>✔ 2 Adresses E-mail Professionnelles</li>
+                            <li>✔ Support technique 30 jours</li>
+                        </ul>
+                    </div>
+                    <a href="#devis" class="btn-outline" onclick="ouvrirOngletPack('web')">Demander ce pack</a>
+                </div>
+
+                <div class="pack-card featured">
+                    <span class="popular-tag">Le plus demandé</span>
+                    <div>
+                        <h3>Pack Sécurité & Réseau</h3>
+                        <div class="price-tag">
+                            <span class="price-prefix">À partir de</span>
+                            <span class="price-amount">280 000 <small>FCFA</small></span>
+                        </div>
+                        <p class="pack-desc">Pour sécuriser vos locaux et optimiser votre connexion interne.</p>
+                        <ul>
+                            <li>✔ Kit 4 Caméras IP HD + NVR 1To</li>
+                            <li>✔ Accès distance sur Smartphone</li>
+                            <li>✔ Câblage réseau & Configuration</li>
+                            <li>✔ Filtrage & Sécurisation Wi-Fi</li>
+                        </ul>
+                    </div>
+                    <a href="#devis" class="btn-primary" onclick="ouvrirOngletPack('securite')">Demander ce pack</a>
+                </div>
+
+                <div class="pack-card">
+                    <div>
+                        <h3>Pack Entreprise 360°</h3>
+                        <div class="price-tag">
+                            <span class="price-prefix">À partir de</span>
+                            <span class="price-amount">550 000 <small>FCFA</small></span>
+                        </div>
+                        <p class="pack-desc">L'infrastructure complète pour PME exigeantes.</p>
+                        <ul>
+                            <li>✔ Audit & Architecture Réseau complète</li>
+                            <li>✔ Vidéosurveillance étendue (8 caméras)</li>
+                            <li>✔ Plateforme Web sur mesure</li>
+                            <li>✔ 1 mois de maintenance offert</li>
+                        </ul>
+                    </div>
+                    <a href="#devis" class="btn-outline" onclick="ouvrirOngletPack('reseau')">Demander ce pack</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formulaire de Devis à Onglets -->
+        <section id="devis" class="quote-section">
+        <div class="container">
+            <div class="quote-box">
+                <h2 class="section-title">Simulateur de Devis Instantané</h2>
+                <p class="section-subtitle">Sélectionnez votre besoin ci-dessous pour générer votre demande.</p>
+
+                <div class="tabs">
+                    <button type="button" class="tab-btn active" id="btn-reseau" onclick="changerOnglet('reseau', this)">🌐 Réseau & IT</button>
+                    <button type="button" class="tab-btn" id="btn-securite" onclick="changerOnglet('securite', this)">🛡️ Caméras & Sécurité</button>
+                    <button type="button" class="tab-btn" id="btn-web" onclick="changerOnglet('web', this)">💻 Site Web & App</button>
+                </div>
+
+                <form id="quoteForm" onsubmit="envoyerDevisWhatsApp(event)">
+                    <input type="hidden" id="serviceType" value="Réseau & IT">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientName">Nom complet ou Entreprise *</label>
+                            <input type="text" id="clientName" placeholder="Ex: Jean Dupont / SARL Atlas" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientCity">Ville / Quartier *</label>
+                            <input type="text" id="clientCity" placeholder="Ex: Douala, Akwa" required>
+                        </div>
+                    </div>
+
+                    <div class="tab-content active" id="tab-reseau">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="networkType">Type d'intervention</label>
+                                <select id="networkType">
+                                    <option value="Installation Wi-Fi Pro (UniFi/MikroTik)">Installation Wi-Fi Pro (UniFi/MikroTik)</option>
+                                    <option value="Câblage réseau RJ45 / Baie">Câblage réseau RJ45 / Baie de brassage</option>
+                                    <option value="Configuration Routeur / VPN / Filtrage">Configuration Routeur / VPN / Filtrage</option>
+                                    <option value="Maintenance parc informatique">Maintenance parc informatique</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="postesCount">Nombre approximatif de postes</label>
+                                <input type="number" id="postesCount" placeholder="Ex: 15" min="1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-securite">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="securityType">Système souhaité</label>
+                                <select id="securityType">
+                                    <option value="Vidéosurveillance IP (Hikvision)">Vidéosurveillance IP (Hikvision)</option>
+                                    <option value="Contrôle d'accès / Badgeuse">Contrôle d'accès / Pointeuse biométrique</option>
+                                    <option value="Audit Cybersécurité & Pare-feu">Audit Cybersécurité & Pare-feu</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="cameraCount">Nombre de caméras / points d'accès</label>
+                                <input type="number" id="cameraCount" placeholder="Ex: 4" min="1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-web">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="webType">Type de projet Web</label>
+                                <select id="webType">
+                                    <option value="Site Vitrine Entreprise">Site Vitrine Entreprise</option>
+                                    <option value="Plateforme de Réservation / Devis">Plateforme de Réservation / Devis</option>
+                                    <option value="Boutique E-commerce">Boutique E-commerce</option>
+                                    <option value="Refonte / Maintenance de site">Refonte / Maintenance de site existant</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="webDeadline">Délai souhaité</label>
+                                <select id="webDeadline">
+                                    <option value="Urgent (moins de 2 semaines)">Urgent (moins de 2 semaines)</option>
+                                    <option value="Standard (2 à 4 semaines)">Standard (2 à 4 semaines)</option>
+                                    <option value="Flexible">Flexible</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectDetails">Précisions sur votre besoin</label>
+                        <textarea id="projectDetails" rows="3" placeholder="Décrivez brièvement votre local..."></textarea>
+                    </div>
+
+                    <a id="btnWhatsAppDirect" href="https://wa.me" target="_blank" class="btn-primary btn-full" style="text-align:center; display:block;" onclick="preparerLienWhatsApp()">Envoyer la demande via WhatsApp 🚀</a>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo">CyberTech<span>237</span></a>
+                <p>Votre partenaire technologique de confiance au Cameroun.</p>
+            </div>
+            <div class="footer-links">
+                <p>📍 Douala, Cameroun</p>
+                <p>📧 CyberTech237@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function changerOnglet(nomOnglet, boutonClique) {
+            var boutons = document.querySelectorAll('.tab-btn');
+            for (var i = 0; i < boutons.length; i++) { boutons[i].classList.remove('active'); }
+            var contenus = document.querySelectorAll('.tab-content');
+            for (var j = 0; j < contenus.length; j++) { contenus[j].classList.remove('active'); }
+            if (boutonClique) { boutonClique.classList.add('active'); }
+            var cible = document.getElementById('tab-' + nomOnglet);
+            if (cible) { cible.classList.add('active'); }
+            var champService = document.getElementById('serviceType');
+            if (champService && boutonClique) { champService.value = boutonClique.textContent.trim(); }
+        }
+
+        function preparerLienWhatsApp() {
+            var name = document.getElementById('clientName').value;
+            var city = document.getElementById('clientCity').value;
+            var service = document.getElementById('serviceType').value;
+            var details = document.getElementById('projectDetails').value;
+            var texte = "DEVIS CYBERTECH237 - Client: " + name + " | Ville: " + city + " | Pole: " + service + " | Details: " + details;
+            var lien = document.getElementById('btnWhatsAppDirect');
+            lien.href = "https://whatsapp.com" + encodeURIComponent(texte);
+        }
+    </script>
+</body>
+</html>

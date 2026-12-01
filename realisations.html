@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations & Études de Cas | CyberTech237</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">CyberTech<span>237</span></a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Menu">☰</button>
+            <nav id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li class="dropdown">
+                        <a href="index.html#services">Expertises ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services/reseaux-it.html">🌐 Infrastructures & Réseaux</a></li>
+                            <li><a href="services/securite-cameras.html">🛡️ Vidéosurveillance & Cyber</a></li>
+                            <li><a href="services/developpement-web.html">💻 Développement Web</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#packs">Packs PME</a></li>
+                    <li><a href="realisations.html" class="active-link">Réalisations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html#devis" class="btn-nav">Devis Gratuit</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Accueil</a> / <span>Réalisations</span>
+            </div>
+            <span class="badge">Portfolio & Déploiements</span>
+            <h1>Nos réalisations techniques et solutions déployées.</h1>
+            <p>Découvrez quelques exemples concrets d'infrastructures réseau, systèmes de vidéosurveillance et plateformes web réalisés pour des entreprises et structures locales.</p>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+            
+            <!-- Boutons de Filtres -->
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button type="button" class="filter-btn" data-filter="reseau">🌐 Réseaux & IT</button>
+                <button type="button" class="filter-btn" data-filter="securite">🛡️ Sécurité & Caméras</button>
+                <button type="button" class="filter-btn" data-filter="web">💻 Développement Web</button>
+            </div>
+
+            <!-- Grille des Projets -->
+            <div class="grid-3 portfolio-grid">
+
+                <div class="project-card" data-category="web">
+                    <div class="project-banner web-bg">
+                        <span class="project-tag">Développement Web</span>
+                        <div class="project-icon">🏢</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Portail Web & Gestion Centre Commercial</h3>
+                        <p class="project-loc">📍 Douala, Cameroun</p>
+                        <p class="project-desc">Conception d'un site web sur mesure présentant les espaces commerciaux, les services et un système de demande de réservation d'espaces.</p>
+                        <div class="project-tech">
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="reseau">
+                    <div class="project-banner net-bg">
+                        <span class="project-tag">Réseaux & IT</span>
+                        <div class="project-icon">📡</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Architecture Wi-Fi Pro & Filtrage MikroTik</h3>
+                        <p class="project-loc">📍 Akwa, Douala</p>
+                        <p class="project-desc">Déploiement d'un réseau d'entreprise segmenté (VLAN employés / invités), contrôle d'accès par adresse MAC et blocage des flux non professionnels.</p>
+                        <div class="project-tech">
+                            <span>MikroTik</span>
+                            <span>Ubiquiti UniFi</span>
+                            <span>Câblage Cat6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="securite">
+                    <div class="project-banner sec-bg">
+                        <span class="project-tag">Vidéosurveillance</span>
+                        <div class="project-icon">📹</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Vidéosurveillance IP 8 Caméras & Accès Mobile</h3>
+                        <p class="project-loc">📍 ARI, Douala</p>
+                        <p class="project-desc">Installation complète d'un kit Hikvision IP avec vision nocturne, boîtes de dérivation étanches, NVR sécurisé et visualisation en temps réel sur smartphone.</p>
+                        <div class="project-tech">
+                            <span>Hikvision IP</span>
+                            <span>iVMS-4200</span>
+                            <span>PoE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-banner web-bg">
+                        <span class="project-tag">Développement Web</span>
+                        <div class="project-icon">🍽️</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Plateforme de Réservation Événements & Restaurant</h3>
+                        <p class="project-loc">📍 Douala, Cameroun</p>
+                        <p class="project-desc">Création d'une interface moderne permettant aux clients de consulter les offres et de réserver une table ou un espace événementiel avec confirmation rapide.</p>
+                        <div class="project-tech">
+                            <span>Interface Moderne</span>
+                            <span>Formulaires Automatisés</span>
+                            <span>WhatsApp API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="reseau">
+                    <div class="project-banner net-bg">
+                        <span class="project-tag">Systèmes & Réseaux</span>
+                        <div class="project-icon">🖥️</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Serveur Local & Partage Sécurisé PME</h3>
+                        <p class="project-loc">📍 Bonamoussadi, Douala</p>
+                        <p class="project-desc">Mise en place d'un serveur Windows Server pour la centralisation des dossiers partagés, la gestion des droits utilisateurs et l'impression réseau.</p>
+                        <div class="project-tech">
+                            <span>Windows Server</span>
+                            <span>Active Directory</span>
+                            <span>Baie de brassage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="securite">
+                    <div class="project-banner sec-bg">
+                        <span class="project-tag">Sécurité & Contrôle</span>
+                        <div class="project-icon">🔐</div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Sécurisation Périmétrique & Contrôle d'Accès</h3>
+                        <p class="project-loc">📍 Deido, Douala</p>
+                        <p class="project-desc">Installation de caméras extérieures haute définition et d'un système de contrôle d'accès pour sécuriser les entrées d'un entrepôt commercial.</p>
+                        <div class="project-tech">
+                            <span>Caméras Bullet HD</span>
+                            <span>Protection Onduleur</span>
+                            <span>Monitoring 24/7</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Vous avez un projet similaire pour votre structure ?</h2>
+                <p>Parlons de vos besoins techniques et recevez une proposition adaptée à votre budget.</p>
+                <div class="hero-buttons">
+                    <a href="index.html#devis" class="btn-primary">Demander un devis gratuit</a>
+                    <a href="https://WhatsApp.com" target="_blank" class="btn-secondary">Échanger sur WhatsApp 💬</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo">CyberTech<span>237</span></a>
+                <p>Votre partenaire technologique de confiance au Cameroun.</p>
+            </div>
+            <div class="footer-links">
+                <p>📍 Douala, Cameroun</p>
+                <p>📧 cybertech237@gmail.com</p>
+            </div>
